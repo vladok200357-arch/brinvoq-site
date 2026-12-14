@@ -1,0 +1,20 @@
+{
+  "name": "brinvoq-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/generate.mjs && vite --host 127.0.0.1",
+    "build": "node scripts/generate.mjs && vite build && node scripts/audit-dist.mjs",
+    "preview": "node scripts/serve-static.mjs",
+    "test": "node --test tests/site.test.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "sharp": "^0.35.5",
+    "vite": "^7.1.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
